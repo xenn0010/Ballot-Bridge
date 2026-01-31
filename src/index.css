@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,600&display=swap');
+
+:root {
+  --text-white: #ffffff;
+  --bg-dark: #000000;
+  --glass: rgba(0, 0, 0, 0.4);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: 'Instrument Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.glass-card {
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+}
+
+.brand-serif {
+  font-family: 'Newsreader', serif;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.brand-sans {
+  font-family: 'Instrument Sans', sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
